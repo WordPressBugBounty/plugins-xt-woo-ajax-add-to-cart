@@ -5,10 +5,10 @@ Contributors: XplodedThemes
 Author: XplodedThemes
 Author URI: https://www.xplodedthemes.com
 Tags: add to cart, ajax add to cart, woocommerce, woocommerce add to cart, add to cart redirect
-Requires at least: 4.8
+Requires at least: 6.6
 Tested up to: 7.1
-Stable tag: 1.1.11
-Requires PHP: 5.4
+Stable tag: 1.2.1
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,17 @@ The plugin is totally free! It is also included and loaded by our other plugins:
 *Note:* All our plugins are localized / translatable by default. This is very important for all users worldwide. So please contribute your language to the plugin to make it even more useful.
 
 == Changelog ==
+
+#### V.1.2.1 - 2026-12-08
+- **security**: XT Framework 3.0.0.43: the Plans and Pricing screen no longer acts on redirect messages posted by other websites (one could send the screen to any address, javascript: links included), and the plugin's admin screens now tell the browser to cut the link to a window from another site that opened them
+- **new**: the first release on XT Framework 3: a new settings screen with a live preview of your shop and product pages, search, Insights and Modules. Every saved setting stays exactly as it is
+- **update**: Versions 1.2.0 below were not released separately; their changes ship in this version
+
+#### V.1.2.0 - not released separately
+- **new**: A new settings screen (XT Framework 3) with a live preview of your shop and product pages, and search. Every setting you saved stays exactly as it is: same values, same storefront, nothing to migrate, and the Customizer keeps working on the same settings
+- **new**: Insights: anonymous counts of products added to the cart without a page reload, from grids and product pages, with the most added products. Can be switched off under Modules
+- **update**: XT Framework 3.0.0.40: the cart refreshes right away when products are added or removed with WooCommerce blocks, "Force showing add to cart button" also covers block product grids, and the add to cart scripts load in the footer
+- **fix**: No early translation loading notice on WordPress 6.7+
 
 #### V.1.1.11 - 2026-10-21
 - **update**: XT Framework 2.5.17 (includes 2.5.16), fixing the pricing page showing "/ year" for monthly plans, adding annual and lifetime savings badges inside the billing cycle switcher, making the System Status IP and TLS lookups opt-in, updating Select2 to 4.1.0, SelectWoo to 1.0.10 and the alpha color picker to 3.0.4, removing the unused Xirki telemetry module, and hardening settings preview requests and saved settings values

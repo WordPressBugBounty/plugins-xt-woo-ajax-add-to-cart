@@ -36,9 +36,6 @@ class XT_WOOATC_Admin {
         // Init modules
         add_filter($this->core->plugin_prefix('modules'), array( $this, 'modules'), 1, 1);
 
-        // Init customizer options
-        add_filter( $this->core->plugin_prefix( 'customizer_fields' ), array( $this, 'customizer_fields'), 1, 2 );
-
         add_filter('xtfw_modules_set_shared_by', array($this, 'module_set_shared_by'), 10, 3);
 
         add_action('init', array($this, 'already_installed_notice'));
@@ -49,11 +46,6 @@ class XT_WOOATC_Admin {
         $modules[] = 'add-to-cart';
         $modules[] = 'add-to-cart2';
         return $modules;
-    }
-
-    public function customizer_fields( $fields, XT_Framework_Customizer $customizer ) {
-
-        return $fields;
     }
 
     public function module_set_shared_by($set_shared_by, $module_id, $plugin_slug) {
@@ -98,6 +90,7 @@ class XT_WOOATC_Admin {
             // replace last comma with &
             $plugin_list = preg_replace('~(.*)' . preg_quote(',', '~') . '~', '$1' . ' &', $plugin_list, 1);
 
+            /* translators: %s: names of the XT plugins that already load this feature. */
             $message = sprintf(esc_html__("{title}: This plugin can be disabled since it is already loaded by %s", 'xt-woo-ajax-add-to-cart'), $plugin_list);
 
             $this->core->plugin_notices()->add_warning_message($message);
