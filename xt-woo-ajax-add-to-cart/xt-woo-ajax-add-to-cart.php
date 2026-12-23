@@ -11,9 +11,9 @@
  * Plugin Name: XT Ajax Add To Cart for WooCommerce
  * Plugin URI:  https://xplodedthemes.com/products/woo-ajax-add-to-cart/
  * Description: Shop / Single Ajax Add To Cart for WooCommerce will allow users to add single products or variable products to the cart without the need to reload the entire site each time.
- * Version:     1.2.1
+ * Version:     1.2.2
  * WC requires at least: 4.0
- * WC tested up to: 11.2.1
+ * WC tested up to: 11.2.2
  * Author:      XplodedThemes
  * Author URI:  https://xplodedthemes.com
  * Text Domain: xt-woo-ajax-add-to-cart
@@ -34,7 +34,7 @@ $market = '##XT_MARKET##';
 $market = ( strpos( $market, 'XT_MARKET' ) !== false ) ? 'freemius' : $market;
 
 $xt_wooatc_plugin = array(
-    'version'       => '1.2.1',
+    'version'       => '1.2.2',
     'name'          => 'Ajax Add To Cart for WooCommerce',
     'menu_name'     => 'Ajax Add To Cart',
     'url'           => 'https://xplodedthemes.com/products/woo-ajax-add-to-cart/',
